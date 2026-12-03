@@ -25,12 +25,18 @@
   .region.open .list { display:block; }
   .list button { display:flex; gap:8px; align-items:center; width:100%; text-align:left; border:0; background:none; padding:4px 6px; font-size:12.5px; cursor:pointer; border-radius:5px; }
   .list button:hover { background:#f1f3f6; }
-  .list button.on { background:#fff4c2; font-weight:600; }
+  .list button.on { background:#ffd43b; font-weight:600; }
+  .list button.on .num { background:#1b1f27 !important; }
   .num { display:inline-flex; justify-content:center; align-items:center; min-width:20px; height:18px; border-radius:4px; color:#fff; font-size:11px; font-weight:700; }
   .marker { cursor:pointer; pointer-events:auto; transform:translate(-50%,-70%); transition:transform .15s; }
   .marker svg { display:block; overflow:visible; }
-  .marker.sel { transform:translate(-50%,-70%) scale(1.6); z-index:10; }
-  .marker:hover { transform:translate(-50%,-70%) scale(1.3); }
+  .marker svg { transition:transform .15s; transform-origin:50% 70%; }
+  .marker.sel { z-index:10; }
+  .marker.sel svg { transform:scale(1.7); }
+  .marker:hover svg { transform:scale(1.3); }
+  .marker.sel:hover svg { transform:scale(1.7); }
+  .marker.sel polygon { fill:#ffd43b; stroke:#1b1f27; }
+  .marker.sel text { fill:#1b1f27; }
   .pin { cursor:pointer; pointer-events:auto; transform:translate(-50%,-100%); transition:transform .15s; }
   .pin svg { display:block; overflow:visible; }
   .pin .glow { animation:pulse 2.4s ease-in-out infinite; transform-origin:16px 44px; }
@@ -89,7 +95,7 @@ const TRENCH_LABELS = [ { t:'Hikurangi Trough', lat:-40.6, lng:178.9 }, { t:'Sag
   { t:'Middle America Trench', lat:14.6, lng:-99.0 }, { t:'Middle America Trench', lat:8.9, lng:-87.0 }, { t:'Colombia-Ecuador Trench', lat:-0.4, lng:-81.6 } ];
 const CAP = {
   fit: 'Top: detrended GPS displacement (gray) and the two-mode physics model, refitted in each segment (blue). Red dashed: transitions picked from the GPS alone. Bottom: weight φ of the deeper (black) mode (yellow).',
-  phase: 'Delay embedding (3 dimensions, lag at the first minimum of the average mutual information), rotated by PCA. Drag to rotate, scroll to zoom. The starting view is PC2 vs PC3. Uses the whole record (descriptive only). Color indicates time evolution from purple to yellow.',
+  phase: 'Delay embedding (3 dimensions, lag at the first minimum of the average mutual information), rotated by PCA. Drag to rotate, scroll to zoom. The starting view is PC2 vs PC3. Uses the whole record. Color indicates time evolution from purple to yellow.',
   rolling: 'Rolling nearest-neighbor forecasts started every 10 days from 100 days before the transition (blue dotted), extending 1 year. No lookahead: the open physics segment is refitted at each start. Bottom row: forecast trajectories drawn on the phase space (gray = history, black = last 120 days, color = days before the transition, as in the color bar above).'
 };
 const VIR = ['#440154','#482878','#3e4989','#31688e','#26828e','#1f9e89','#35b779','#6ece58','#b5de2b','#fde725'];
@@ -113,7 +119,7 @@ const globe = Globe()(document.getElementById('globe'))
     const el = document.createElement('div'); el.className = 'marker'; el.title = `${d.num}. ${d.station} (${d.region_name})`;
     el.innerHTML = `<svg width="22" height="20" viewBox="0 0 22 20"><polygon points="11,1 21,19 1,19" fill="${COL[d.depth_class]}" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
       <text x="11" y="16.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">${d.num}</text></svg>`;
-    el.onclick = e => { e.stopPropagation(); openRegion(d.region, true); };
+    el.onclick = e => { e.stopPropagation(); openStation(d); };
     markers[d.key] = el; return el;
   });
 globe.controls().autoRotate = false;
@@ -150,9 +156,9 @@ fetch('stations.json').then(r => r.json()).then(recs => {
 function flyTo(pov, ms) {   // stop the spin, fly, then re-center (the spin can carry on briefly during the flight)
   const c = globe.controls(); c.autoRotate = false; globe.pointOfView(pov, ms); setTimeout(() => globe.pointOfView(pov, 250), ms + 80);
 }
-function openRegion(id, show) {
+function openRegion(id, show, fly = true) {
   document.querySelectorAll('.region').forEach(r => r.classList.toggle('open', show && r.id === 'reg-' + id));
-  if (!show) return;
+  if (!show || !fly) return;
   const g = regions[id]; globe.controls().autoRotate = false;
   const lat = g.sts.reduce((a, p) => a + p.lat, 0) / g.sts.length, lng = g.sts.reduce((a, p) => a + p.lon, 0) / g.sts.length;
   const span = Math.max(...g.sts.map(p => Math.max(Math.abs(p.lat - lat), Math.abs(p.lon - lng))));
@@ -161,6 +167,7 @@ function openRegion(id, show) {
   document.getElementById('reg-' + id).scrollIntoView({ block:'nearest', behavior:'smooth' });
 }
 function openStation(d) {
+  openRegion(d.region, true, false);
   Object.values(markers).forEach(m => m.classList.remove('sel')); markers[d.key] && markers[d.key].classList.add('sel');
   document.querySelectorAll('.list button').forEach(b => b.classList.toggle('on', b.dataset.key === d.key));
   flyTo({ lat:d.lat, lng:d.lon, altitude:Math.min(globe.pointOfView().altitude, 0.25) }, 1000);
