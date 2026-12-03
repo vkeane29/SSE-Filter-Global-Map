@@ -88,7 +88,7 @@ const TRENCH_LABELS = [ { t:'Hikurangi Trough', lat:-40.6, lng:178.9 }, { t:'Sag
   { t:'Cascadia Subduction Zone', lat:45.5, lng:-126.3 }, { t:'Alaska-Aleutian Trench', lat:54.6, lng:-153.5 },
   { t:'Middle America Trench', lat:14.6, lng:-99.0 }, { t:'Middle America Trench', lat:8.9, lng:-87.0 }, { t:'Colombia-Ecuador Trench', lat:-0.4, lng:-81.6 } ];
 const CAP = {
-  fit: 'Gray: detrended GPS displacement. Blue: two-mode physics model, refitted in each segment. Red dashed: transitions picked from the GPS alone. Yellow: weight φ of the deeper (black) mode, right axis.',
+  fit: 'Top: detrended GPS displacement (gray) and the two-mode physics model, refitted in each segment (blue). Red dashed: transitions picked from the GPS alone. Bottom: weight φ of the deeper (black) mode (yellow).',
   phase: 'Delay embedding (3 dimensions, lag at the first minimum of the average mutual information), rotated by PCA. Drag to rotate, scroll to zoom. The starting view is PC2 vs PC3. Uses the whole record (descriptive only). Color indicates time evolution from purple to yellow.',
   rolling: 'Rolling nearest-neighbor forecasts started every 10 days from 100 days before the transition (blue dotted), extending 1 year. No lookahead: the open physics segment is refitted at each start. Bottom row: forecast trajectories drawn on the phase space (gray = history, black = last 120 days, color = days before the transition, as in the color bar above).'
 };
