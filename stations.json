@@ -1,0 +1,1438 @@
+[
+{
+"id": "nz_CKID",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "CKID",
+"record": "",
+"lat": -39.6579,
+"lon": 177.0764,
+"r2": 0.7,
+"n_trans": 11,
+"years": "2006.4-2026.3",
+"fit": "img/fit/nz_CKID.png",
+"phase": "img/phase/nz_CKID.png",
+"rolling": [
+"img/rolling/nz_CKID_T2022.99.png",
+"img/rolling/nz_CKID_T2025.19.png"
+]
+},
+{
+"id": "nz_CNST",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "CNST",
+"record": "",
+"lat": -38.488,
+"lon": 178.2111,
+"r2": 0.85,
+"n_trans": 13,
+"years": "2007.8-2026.3",
+"fit": "img/fit/nz_CNST.png",
+"phase": "img/phase/nz_CNST.png",
+"rolling": [
+"img/rolling/nz_CNST_T2023.72.png",
+"img/rolling/nz_CNST_T2024.83.png"
+]
+},
+{
+"id": "nz_GISB",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "GISB",
+"record": "",
+"lat": -38.6353,
+"lon": 177.886,
+"r2": 0.88,
+"n_trans": 13,
+"years": "2002.5-2026.3",
+"fit": "img/fit/nz_GISB.png",
+"phase": "img/phase/nz_GISB.png",
+"rolling": [
+"img/rolling/nz_GISB_T2024.79.png",
+"img/rolling/nz_GISB_T2025.89.png"
+]
+},
+{
+"id": "nz_KOKO",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "KOKO",
+"record": "",
+"lat": -39.0161,
+"lon": 177.6678,
+"r2": 0.75,
+"n_trans": 13,
+"years": "2004.8-2026.3",
+"fit": "img/fit/nz_KOKO.png",
+"phase": "img/phase/nz_KOKO.png",
+"rolling": [
+"img/rolling/nz_KOKO_T2024.88.png",
+"img/rolling/nz_KOKO_T2025.90.png"
+]
+},
+{
+"id": "nz_MAHI",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "MAHI",
+"record": "",
+"lat": -39.1526,
+"lon": 177.907,
+"r2": 0.81,
+"n_trans": 11,
+"years": "2007.6-2026.3",
+"fit": "img/fit/nz_MAHI.png",
+"phase": "img/phase/nz_MAHI.png",
+"rolling": [
+"img/rolling/nz_MAHI_T2023.40.png",
+"img/rolling/nz_MAHI_T2024.83.png"
+]
+},
+{
+"id": "nz_PAWA",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "PAWA",
+"record": "",
+"lat": -40.0331,
+"lon": 176.8639,
+"r2": 0.74,
+"n_trans": 6,
+"years": "2005.2-2026.3",
+"fit": "img/fit/nz_PAWA.png",
+"phase": "img/phase/nz_PAWA.png",
+"rolling": [
+"img/rolling/nz_PAWA_T2021.35.png",
+"img/rolling/nz_PAWA_T2024.52.png"
+]
+},
+{
+"id": "nz_PORA",
+"region": "nz",
+"region_name": "New Zealand (Hikurangi)",
+"depth_class": "shallow",
+"depth": "5-20 km",
+"station": "PORA",
+"record": "",
+"lat": -40.2664,
+"lon": 176.6352,
+"r2": 0.76,
+"n_trans": 5,
+"years": "2006.2-2026.3",
+"fit": "img/fit/nz_PORA.png",
+"phase": "img/phase/nz_PORA.png",
+"rolling": [
+"img/rolling/nz_PORA_T2021.36.png",
+"img/rolling/nz_PORA_T2022.78.png"
+]
+},
+{
+"id": "boso_I037_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I037",
+"record": "post",
+"lat": 35.3331,
+"lon": 140.1468,
+"r2": 0.61,
+"n_trans": 10,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I037_post.png",
+"phase": "img/phase/boso_I037_post.png",
+"rolling": [
+"img/rolling/boso_I037_post_T2026.48.png",
+"img/rolling/boso_I037_post_T2026.72.png"
+]
+},
+{
+"id": "boso_I037_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I037",
+"record": "pre",
+"lat": 35.3331,
+"lon": 140.1468,
+"r2": 0.54,
+"n_trans": 13,
+"years": "1994.3-2011.2",
+"fit": "img/fit/boso_I037_pre.png",
+"phase": "img/phase/boso_I037_pre.png",
+"rolling": [
+"img/rolling/boso_I037_pre_T2008.09.png",
+"img/rolling/boso_I037_pre_T2010.09.png"
+]
+},
+{
+"id": "boso_I039_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I039",
+"record": "post",
+"lat": 35.1437,
+"lon": 139.8436,
+"r2": 0.36,
+"n_trans": 22,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I039_post.png",
+"phase": "img/phase/boso_I039_post.png",
+"rolling": [
+"img/rolling/boso_I039_post_T2026.22.png",
+"img/rolling/boso_I039_post_T2026.75.png"
+]
+},
+{
+"id": "boso_I039_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I039",
+"record": "pre",
+"lat": 35.1437,
+"lon": 139.8436,
+"r2": 0.57,
+"n_trans": 11,
+"years": "1994.3-2011.2",
+"fit": "img/fit/boso_I039_pre.png",
+"phase": "img/phase/boso_I039_pre.png",
+"rolling": [
+"img/rolling/boso_I039_pre_T2004.25.png",
+"img/rolling/boso_I039_pre_T2005.65.png"
+]
+},
+{
+"id": "boso_I041_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I041",
+"record": "post",
+"lat": 35.1659,
+"lon": 140.268,
+"r2": 0.8,
+"n_trans": 7,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I041_post.png",
+"phase": "img/phase/boso_I041_post.png",
+"rolling": [
+"img/rolling/boso_I041_post_T2019.64.png",
+"img/rolling/boso_I041_post_T2024.12.png"
+]
+},
+{
+"id": "boso_I041_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I041",
+"record": "pre",
+"lat": 35.1659,
+"lon": 140.268,
+"r2": 0.67,
+"n_trans": 8,
+"years": "1994.3-2011.2",
+"fit": "img/fit/boso_I041_pre.png",
+"phase": "img/phase/boso_I041_pre.png",
+"rolling": [
+"img/rolling/boso_I041_pre_T2002.67.png",
+"img/rolling/boso_I041_pre_T2007.47.png"
+]
+},
+{
+"id": "boso_I044_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I044",
+"record": "post",
+"lat": 35.1119,
+"lon": 140.0793,
+"r2": 0.63,
+"n_trans": 13,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I044_post.png",
+"phase": "img/phase/boso_I044_post.png",
+"rolling": [
+"img/rolling/boso_I044_post_T2023.84.png",
+"img/rolling/boso_I044_post_T2026.66.png"
+]
+},
+{
+"id": "boso_I044_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I044",
+"record": "pre",
+"lat": 35.1119,
+"lon": 140.0793,
+"r2": 0.67,
+"n_trans": 9,
+"years": "1994.4-2011.2",
+"fit": "img/fit/boso_I044_pre.png",
+"phase": "img/phase/boso_I044_pre.png",
+"rolling": [
+"img/rolling/boso_I044_pre_T2004.21.png",
+"img/rolling/boso_I044_pre_T2006.40.png"
+]
+},
+{
+"id": "boso_I045_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I045",
+"record": "post",
+"lat": 35.2548,
+"lon": 139.9543,
+"r2": 0.36,
+"n_trans": 7,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I045_post.png",
+"phase": "img/phase/boso_I045_post.png",
+"rolling": [
+"img/rolling/boso_I045_post_T2023.25.png",
+"img/rolling/boso_I045_post_T2024.13.png"
+]
+},
+{
+"id": "boso_I045_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I045",
+"record": "pre",
+"lat": 35.2548,
+"lon": 139.9543,
+"r2": 0.6,
+"n_trans": 20,
+"years": "1994.3-2011.2",
+"fit": "img/fit/boso_I045_pre.png",
+"phase": "img/phase/boso_I045_pre.png",
+"rolling": [
+"img/rolling/boso_I045_pre_T2007.03.png",
+"img/rolling/boso_I045_pre_T2009.13.png"
+]
+},
+{
+"id": "boso_I047_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I047",
+"record": "post",
+"lat": 34.9541,
+"lon": 139.8641,
+"r2": 0.27,
+"n_trans": 22,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_I047_post.png",
+"phase": "img/phase/boso_I047_post.png",
+"rolling": [
+"img/rolling/boso_I047_post_T2026.17.png",
+"img/rolling/boso_I047_post_T2026.66.png"
+]
+},
+{
+"id": "boso_I047_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "I047",
+"record": "pre",
+"lat": 34.9541,
+"lon": 139.8641,
+"r2": 0.78,
+"n_trans": 6,
+"years": "1994.3-2011.2",
+"fit": "img/fit/boso_I047_pre.png",
+"phase": "img/phase/boso_I047_pre.png",
+"rolling": [
+"img/rolling/boso_I047_pre_T2000.62.png",
+"img/rolling/boso_I047_pre_T2004.74.png"
+]
+},
+{
+"id": "boso_J226_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "J226",
+"record": "post",
+"lat": 35.2432,
+"lon": 140.3849,
+"r2": 0.84,
+"n_trans": 4,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_J226_post.png",
+"phase": "img/phase/boso_J226_post.png",
+"rolling": [
+"img/rolling/boso_J226_post_T2018.38.png",
+"img/rolling/boso_J226_post_T2024.11.png"
+]
+},
+{
+"id": "boso_J226_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "J226",
+"record": "pre",
+"lat": 35.2432,
+"lon": 140.3849,
+"r2": 0.75,
+"n_trans": 10,
+"years": "1996.3-2011.2",
+"fit": "img/fit/boso_J226_pre.png",
+"phase": "img/phase/boso_J226_pre.png",
+"rolling": [
+"img/rolling/boso_J226_pre_T2007.85.png",
+"img/rolling/boso_J226_pre_T2009.94.png"
+]
+},
+{
+"id": "boso_J227_post",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "J227",
+"record": "post",
+"lat": 35.0028,
+"lon": 139.9749,
+"r2": 0.53,
+"n_trans": 13,
+"years": "2011.4-2026.8",
+"fit": "img/fit/boso_J227_post.png",
+"phase": "img/phase/boso_J227_post.png",
+"rolling": [
+"img/rolling/boso_J227_post_T2026.49.png",
+"img/rolling/boso_J227_post_T2026.66.png"
+]
+},
+{
+"id": "boso_J227_pre",
+"region": "boso",
+"region_name": "Boso, Japan",
+"depth_class": "shallow",
+"depth": "10-20 km",
+"station": "J227",
+"record": "pre",
+"lat": 35.0028,
+"lon": 139.9749,
+"r2": 0.73,
+"n_trans": 3,
+"years": "1996.2-2011.2",
+"fit": "img/fit/boso_J227_pre.png",
+"phase": "img/phase/boso_J227_pre.png",
+"rolling": [
+"img/rolling/boso_J227_pre_T2000.45.png",
+"img/rolling/boso_J227_pre_T2004.33.png"
+]
+},
+{
+"id": "ecuador_CSECW_post",
+"region": "ecuador",
+"region_name": "Manta / Esmeraldas, Ecuador",
+"depth_class": "shallow",
+"depth": "shallow (few events)",
+"station": "CSECW",
+"record": "post",
+"lat": -1.0531,
+"lon": -80.7284,
+"r2": 0.51,
+"n_trans": 5,
+"years": "2016.5-2026.5",
+"fit": "img/fit/ecuador_CSECW_post.png",
+"phase": "img/phase/ecuador_CSECW_post.png",
+"rolling": [
+"img/rolling/ecuador_CSECW_post_T2024.10.png",
+"img/rolling/ecuador_CSECW_post_T2025.57.png"
+]
+},
+{
+"id": "ecuador_CSECW_pre",
+"region": "ecuador",
+"region_name": "Manta / Esmeraldas, Ecuador",
+"depth_class": "shallow",
+"depth": "shallow (few events)",
+"station": "CSECW",
+"record": "pre",
+"lat": -1.0531,
+"lon": -80.7284,
+"r2": 0.12,
+"n_trans": 9,
+"years": "2009.0-2016.3",
+"fit": "img/fit/ecuador_CSECW_pre.png",
+"phase": "img/phase/ecuador_CSECW_pre.png",
+"rolling": [
+"img/rolling/ecuador_CSECW_pre_T2015.50.png",
+"img/rolling/ecuador_CSECW_pre_T2015.94.png"
+]
+},
+{
+"id": "ecuador_ESMRW_post",
+"region": "ecuador",
+"region_name": "Manta / Esmeraldas, Ecuador",
+"depth_class": "shallow",
+"depth": "shallow (few events)",
+"station": "ESMRW",
+"record": "post",
+"lat": 0.9346,
+"lon": -79.7244,
+"r2": -0.32,
+"n_trans": 8,
+"years": "2016.5-2026.9",
+"fit": "img/fit/ecuador_ESMRW_post.png",
+"phase": "img/phase/ecuador_ESMRW_post.png",
+"rolling": [
+"img/rolling/ecuador_ESMRW_post_T2025.29.png",
+"img/rolling/ecuador_ESMRW_post_T2025.38.png"
+]
+},
+{
+"id": "ecuador_ESMRW_pre",
+"region": "ecuador",
+"region_name": "Manta / Esmeraldas, Ecuador",
+"depth_class": "shallow",
+"depth": "shallow (few events)",
+"station": "ESMRW",
+"record": "pre",
+"lat": 0.9346,
+"lon": -79.7244,
+"r2": -0.04,
+"n_trans": 16,
+"years": "2008.0-2016.3",
+"fit": "img/fit/ecuador_ESMRW_pre.png",
+"phase": "img/phase/ecuador_ESMRW_pre.png",
+"rolling": [
+"img/rolling/ecuador_ESMRW_pre_T2015.60.png",
+"img/rolling/ecuador_ESMRW_pre_T2015.69.png"
+]
+},
+{
+"id": "cascadia_ALBH",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "ALBH",
+"record": "",
+"lat": 48.3898,
+"lon": -123.4875,
+"r2": 0.21,
+"n_trans": 38,
+"years": "1994.0-2026.7",
+"fit": "img/fit/cascadia_ALBH.png",
+"phase": "img/phase/cascadia_ALBH.png",
+"rolling": [
+"img/rolling/cascadia_ALBH_T2024.56.png",
+"img/rolling/cascadia_ALBH_T2025.70.png"
+]
+},
+{
+"id": "cascadia_NANO",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "NANO",
+"record": "",
+"lat": 49.2948,
+"lon": -124.0865,
+"r2": 0.56,
+"n_trans": 16,
+"years": "1995.4-2026.7",
+"fit": "img/fit/cascadia_NANO.png",
+"phase": "img/phase/cascadia_NANO.png",
+"rolling": [
+"img/rolling/cascadia_NANO_T2022.17.png",
+"img/rolling/cascadia_NANO_T2022.96.png"
+]
+},
+{
+"id": "cascadia_NEAH",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "NEAH",
+"record": "",
+"lat": 48.2979,
+"lon": -124.6249,
+"r2": -0.02,
+"n_trans": 37,
+"years": "1996.0-2026.7",
+"fit": "img/fit/cascadia_NEAH.png",
+"phase": "img/phase/cascadia_NEAH.png",
+"rolling": [
+"img/rolling/cascadia_NEAH_T2024.59.png",
+"img/rolling/cascadia_NEAH_T2025.83.png"
+]
+},
+{
+"id": "cascadia_PGC5",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "PGC5",
+"record": "",
+"lat": 48.6485,
+"lon": -123.4511,
+"r2": 0.41,
+"n_trans": 22,
+"years": "2000.5-2026.7",
+"fit": "img/fit/cascadia_PGC5.png",
+"phase": "img/phase/cascadia_PGC5.png",
+"rolling": [
+"img/rolling/cascadia_PGC5_T2024.57.png",
+"img/rolling/cascadia_PGC5_T2025.69.png"
+]
+},
+{
+"id": "cascadia_SC02",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "SC02",
+"record": "",
+"lat": 48.5462,
+"lon": -123.0076,
+"r2": 0.48,
+"n_trans": 23,
+"years": "2001.9-2026.7",
+"fit": "img/fit/cascadia_SC02.png",
+"phase": "img/phase/cascadia_SC02.png",
+"rolling": [
+"img/rolling/cascadia_SC02_T2024.56.png",
+"img/rolling/cascadia_SC02_T2025.71.png"
+]
+},
+{
+"id": "cascadia_SEAT",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "SEAT",
+"record": "",
+"lat": 47.654,
+"lon": -122.3095,
+"r2": 0.17,
+"n_trans": 33,
+"years": "1996.0-2026.7",
+"fit": "img/fit/cascadia_SEAT.png",
+"phase": "img/phase/cascadia_SEAT.png",
+"rolling": [
+"img/rolling/cascadia_SEAT_T2024.54.png",
+"img/rolling/cascadia_SEAT_T2025.65.png"
+]
+},
+{
+"id": "cascadia_SEDR",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "SEDR",
+"record": "",
+"lat": 48.5216,
+"lon": -122.2238,
+"r2": 0.02,
+"n_trans": 33,
+"years": "1997.8-2026.7",
+"fit": "img/fit/cascadia_SEDR.png",
+"phase": "img/phase/cascadia_SEDR.png",
+"rolling": [
+"img/rolling/cascadia_SEDR_T2024.60.png",
+"img/rolling/cascadia_SEDR_T2025.65.png"
+]
+},
+{
+"id": "cascadia_UCLU",
+"region": "cascadia",
+"region_name": "Cascadia",
+"depth_class": "deep",
+"depth": "~30-40 km (ETS)",
+"station": "UCLU",
+"record": "",
+"lat": 48.9256,
+"lon": -125.5416,
+"r2": 0.14,
+"n_trans": 37,
+"years": "1994.3-2026.7",
+"fit": "img/fit/cascadia_UCLU.png",
+"phase": "img/phase/cascadia_UCLU.png",
+"rolling": [
+"img/rolling/cascadia_UCLU_T2025.15.png",
+"img/rolling/cascadia_UCLU_T2025.76.png"
+]
+},
+{
+"id": "bungo_J085",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J085",
+"record": "",
+"lat": 32.7557,
+"lon": 132.9664,
+"r2": 0.78,
+"n_trans": 4,
+"years": "1994.8-2026.7",
+"fit": "img/fit/bungo_J085.png",
+"phase": "img/phase/bungo_J085.png",
+"rolling": [
+"img/rolling/bungo_J085_T2011.93.png",
+"img/rolling/bungo_J085_T2018.80.png"
+]
+},
+{
+"id": "bungo_J086",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J086",
+"record": "",
+"lat": 33.469,
+"lon": 132.2812,
+"r2": 0.8,
+"n_trans": 5,
+"years": "1994.8-2026.7",
+"fit": "img/fit/bungo_J086.png",
+"phase": "img/phase/bungo_J086.png",
+"rolling": [
+"img/rolling/bungo_J086_T2011.81.png",
+"img/rolling/bungo_J086_T2018.91.png"
+]
+},
+{
+"id": "bungo_J436",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J436",
+"record": "",
+"lat": 33.4468,
+"lon": 132.6934,
+"r2": 0.81,
+"n_trans": 2,
+"years": "1996.2-2026.7",
+"fit": "img/fit/bungo_J436.png",
+"phase": "img/phase/bungo_J436.png",
+"rolling": [
+"img/rolling/bungo_J436_T2012.74.png",
+"img/rolling/bungo_J436_T2018.66.png"
+]
+},
+{
+"id": "bungo_J437",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J437",
+"record": "",
+"lat": 32.9639,
+"lon": 132.5618,
+"r2": 0.6,
+"n_trans": 4,
+"years": "1996.2-2026.7",
+"fit": "img/fit/bungo_J437.png",
+"phase": "img/phase/bungo_J437.png",
+"rolling": [
+"img/rolling/bungo_J437_T2011.53.png",
+"img/rolling/bungo_J437_T2018.78.png"
+]
+},
+{
+"id": "bungo_J447",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J447",
+"record": "",
+"lat": 33.1716,
+"lon": 132.7927,
+"r2": 0.59,
+"n_trans": 8,
+"years": "1996.2-2026.7",
+"fit": "img/fit/bungo_J447.png",
+"phase": "img/phase/bungo_J447.png",
+"rolling": [
+"img/rolling/bungo_J447_T2015.59.png",
+"img/rolling/bungo_J447_T2018.59.png"
+]
+},
+{
+"id": "bungo_J448",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J448",
+"record": "",
+"lat": 32.9912,
+"lon": 132.9992,
+"r2": 0.81,
+"n_trans": 4,
+"years": "1996.2-2026.7",
+"fit": "img/fit/bungo_J448.png",
+"phase": "img/phase/bungo_J448.png",
+"rolling": [
+"img/rolling/bungo_J448_T2011.78.png",
+"img/rolling/bungo_J448_T2018.77.png"
+]
+},
+{
+"id": "bungo_J449",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J449",
+"record": "",
+"lat": 32.8406,
+"lon": 132.7037,
+"r2": 0.61,
+"n_trans": 3,
+"years": "1996.2-2026.7",
+"fit": "img/fit/bungo_J449.png",
+"phase": "img/phase/bungo_J449.png",
+"rolling": [
+"img/rolling/bungo_J449_T2011.59.png",
+"img/rolling/bungo_J449_T2019.57.png"
+]
+},
+{
+"id": "bungo_J681",
+"region": "bungo",
+"region_name": "Bungo Channel, Japan",
+"depth_class": "deep",
+"depth": "25-45 km",
+"station": "J681",
+"record": "",
+"lat": 33.1776,
+"lon": 132.5438,
+"r2": 0.66,
+"n_trans": 3,
+"years": "1997.2-2026.7",
+"fit": "img/fit/bungo_J681.png",
+"phase": "img/phase/bungo_J681.png",
+"rolling": [
+"img/rolling/bungo_J681_T2011.81.png",
+"img/rolling/bungo_J681_T2018.70.png"
+]
+},
+{
+"id": "cook_inlet_AC11S",
+"region": "cook_inlet",
+"region_name": "Cook Inlet, Alaska",
+"depth_class": "deep",
+"depth": "30-60 km",
+"station": "AC11S",
+"record": "",
+"lat": 61.8071,
+"lon": -148.3317,
+"r2": 0.89,
+"n_trans": 7,
+"years": "2005.6-2026.9",
+"fit": "img/fit/cook_inlet_AC11S.png",
+"phase": "img/phase/cook_inlet_AC11S.png",
+"rolling": [
+"img/rolling/cook_inlet_AC11S_T2020.33.png",
+"img/rolling/cook_inlet_AC11S_T2022.28.png"
+]
+},
+{
+"id": "cook_inlet_AC20S",
+"region": "cook_inlet",
+"region_name": "Cook Inlet, Alaska",
+"depth_class": "deep",
+"depth": "30-60 km",
+"station": "AC20S",
+"record": "",
+"lat": 60.9292,
+"lon": -149.3525,
+"r2": 0.77,
+"n_trans": 10,
+"years": "2005.5-2026.9",
+"fit": "img/fit/cook_inlet_AC20S.png",
+"phase": "img/phase/cook_inlet_AC20S.png",
+"rolling": [
+"img/rolling/cook_inlet_AC20S_T2021.08.png",
+"img/rolling/cook_inlet_AC20S_T2021.30.png"
+]
+},
+{
+"id": "cook_inlet_ATW2S",
+"region": "cook_inlet",
+"region_name": "Cook Inlet, Alaska",
+"depth_class": "deep",
+"depth": "30-60 km",
+"station": "ATW2S",
+"record": "",
+"lat": 61.5978,
+"lon": -149.1323,
+"r2": 0.82,
+"n_trans": 3,
+"years": "2000.7-2026.9",
+"fit": "img/fit/cook_inlet_ATW2S.png",
+"phase": "img/phase/cook_inlet_ATW2S.png",
+"rolling": [
+"img/rolling/cook_inlet_ATW2S_T2010.64.png"
+]
+},
+{
+"id": "cook_inlet_ZAN1S",
+"region": "cook_inlet",
+"region_name": "Cook Inlet, Alaska",
+"depth_class": "deep",
+"depth": "30-60 km",
+"station": "ZAN1S",
+"record": "",
+"lat": 61.2292,
+"lon": -149.7802,
+"r2": 0.9,
+"n_trans": 4,
+"years": "2002.9-2026.9",
+"fit": "img/fit/cook_inlet_ZAN1S.png",
+"phase": "img/phase/cook_inlet_ZAN1S.png",
+"rolling": [
+"img/rolling/cook_inlet_ZAN1S_T2010.46.png",
+"img/rolling/cook_inlet_ZAN1S_T2023.86.png"
+]
+},
+{
+"id": "guerrero_ACYAS",
+"region": "guerrero",
+"region_name": "Guerrero, Mexico",
+"depth_class": "deep",
+"depth": "20-45 km",
+"station": "ACYAS",
+"record": "",
+"lat": 16.838,
+"lon": -99.903,
+"r2": 0.86,
+"n_trans": 3,
+"years": "2004.0-2017.2",
+"fit": "img/fit/guerrero_ACYAS.png",
+"phase": "img/phase/guerrero_ACYAS.png",
+"rolling": [
+"img/rolling/guerrero_ACYAS_T2009.74.png",
+"img/rolling/guerrero_ACYAS_T2013.97.png"
+]
+},
+{
+"id": "guerrero_TNATS",
+"region": "guerrero",
+"region_name": "Guerrero, Mexico",
+"depth_class": "deep",
+"depth": "20-45 km",
+"station": "TNATS",
+"record": "",
+"lat": 18.1302,
+"lon": -98.0411,
+"r2": 0.81,
+"n_trans": 3,
+"years": "2014.9-2026.9",
+"fit": "img/fit/guerrero_TNATS.png",
+"phase": "img/phase/guerrero_TNATS.png",
+"rolling": [
+"img/rolling/guerrero_TNATS_T2021.86.png",
+"img/rolling/guerrero_TNATS_T2026.12.png"
+]
+},
+{
+"id": "guerrero_TNMQS",
+"region": "guerrero",
+"region_name": "Guerrero, Mexico",
+"depth_class": "deep",
+"depth": "20-45 km",
+"station": "TNMQS",
+"record": "",
+"lat": 16.7103,
+"lon": -98.6116,
+"r2": 0.85,
+"n_trans": 3,
+"years": "2015.9-2026.9",
+"fit": "img/fit/guerrero_TNMQS.png",
+"phase": "img/phase/guerrero_TNMQS.png",
+"rolling": [
+"img/rolling/guerrero_TNMQS_T2021.51.png",
+"img/rolling/guerrero_TNMQS_T2026.21.png"
+]
+},
+{
+"id": "guerrero_ZIHUS",
+"region": "guerrero",
+"region_name": "Guerrero, Mexico",
+"depth_class": "deep",
+"depth": "20-45 km",
+"station": "ZIHUS",
+"record": "",
+"lat": 17.6069,
+"lon": -101.465,
+"r2": 0.75,
+"n_trans": 2,
+"years": "2001.4-2015.9",
+"fit": "img/fit/guerrero_ZIHUS.png",
+"phase": "img/phase/guerrero_ZIHUS.png",
+"rolling": [
+"img/rolling/guerrero_ZIHUS_T2014.11.png"
+]
+},
+{
+"id": "oaxaca_OAX2S",
+"region": "oaxaca",
+"region_name": "Oaxaca, Mexico",
+"depth_class": "deep",
+"depth": "25-40 km",
+"station": "OAX2S",
+"record": "",
+"lat": 17.0783,
+"lon": -96.7167,
+"r2": 0.91,
+"n_trans": 3,
+"years": "2003.2-2026.5",
+"fit": "img/fit/oaxaca_OAX2S.png",
+"phase": "img/phase/oaxaca_OAX2S.png",
+"rolling": [
+"img/rolling/oaxaca_OAX2S_T2018.39.png",
+"img/rolling/oaxaca_OAX2S_T2020.26.png"
+]
+},
+{
+"id": "oaxaca_OXPES",
+"region": "oaxaca",
+"region_name": "Oaxaca, Mexico",
+"depth_class": "deep",
+"depth": "25-40 km",
+"station": "OXPES",
+"record": "",
+"lat": 15.8887,
+"lon": -97.0753,
+"r2": 0.87,
+"n_trans": 7,
+"years": "2005.3-2022.7",
+"fit": "img/fit/oaxaca_OXPES.png",
+"phase": "img/phase/oaxaca_OXPES.png",
+"rolling": [
+"img/rolling/oaxaca_OXPES_T2017.98.png",
+"img/rolling/oaxaca_OXPES_T2020.57.png"
+]
+},
+{
+"id": "oaxaca_TNNXS",
+"region": "oaxaca",
+"region_name": "Oaxaca, Mexico",
+"depth_class": "deep",
+"depth": "25-40 km",
+"station": "TNNXS",
+"record": "",
+"lat": 17.4076,
+"lon": -97.2239,
+"r2": 0.98,
+"n_trans": 7,
+"years": "2014.9-2026.9",
+"fit": "img/fit/oaxaca_TNNXS.png",
+"phase": "img/phase/oaxaca_TNNXS.png",
+"rolling": [
+"img/rolling/oaxaca_TNNXS_T2023.19.png",
+"img/rolling/oaxaca_TNNXS_T2026.05.png"
+]
+},
+{
+"id": "nicoya_BON2W_post",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "BON2W",
+"record": "post",
+"lat": 9.7645,
+"lon": -85.2025,
+"r2": 0.64,
+"n_trans": 4,
+"years": "2012.9-2022.1",
+"fit": "img/fit/nicoya_BON2W_post.png",
+"phase": "img/phase/nicoya_BON2W_post.png",
+"rolling": [
+"img/rolling/nicoya_BON2W_post_T2017.86.png",
+"img/rolling/nicoya_BON2W_post_T2019.81.png"
+]
+},
+{
+"id": "nicoya_BON2W_pre",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "BON2W",
+"record": "pre",
+"lat": 9.7645,
+"lon": -85.2025,
+"r2": 0.56,
+"n_trans": 2,
+"years": "2004.8-2011.6",
+"fit": "img/fit/nicoya_BON2W_pre.png",
+"phase": "img/phase/nicoya_BON2W_pre.png",
+"rolling": [
+"img/rolling/nicoya_BON2W_pre_T2008.67.png"
+]
+},
+{
+"id": "nicoya_GRZAW_post",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "GRZAW",
+"record": "post",
+"lat": 9.9155,
+"lon": -85.6356,
+"r2": -0.81,
+"n_trans": 12,
+"years": "2013.0-2026.9",
+"fit": "img/fit/nicoya_GRZAW_post.png",
+"phase": "img/phase/nicoya_GRZAW_post.png",
+"rolling": [
+"img/rolling/nicoya_GRZAW_post_T2024.63.png",
+"img/rolling/nicoya_GRZAW_post_T2026.75.png"
+]
+},
+{
+"id": "nicoya_GRZAW_pre",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "GRZAW",
+"record": "pre",
+"lat": 9.9155,
+"lon": -85.6356,
+"r2": 0.22,
+"n_trans": 5,
+"years": "2006.3-2012.7",
+"fit": "img/fit/nicoya_GRZAW_pre.png",
+"phase": "img/phase/nicoya_GRZAW_pre.png",
+"rolling": [
+"img/rolling/nicoya_GRZAW_pre_T2011.47.png",
+"img/rolling/nicoya_GRZAW_pre_T2012.16.png"
+]
+},
+{
+"id": "nicoya_HUA2W_post",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "HUA2W",
+"record": "post",
+"lat": 10.0177,
+"lon": -85.3517,
+"r2": 0.23,
+"n_trans": 6,
+"years": "2012.9-2026.9",
+"fit": "img/fit/nicoya_HUA2W_post.png",
+"phase": "img/phase/nicoya_HUA2W_post.png",
+"rolling": [
+"img/rolling/nicoya_HUA2W_post_T2022.36.png",
+"img/rolling/nicoya_HUA2W_post_T2025.17.png"
+]
+},
+{
+"id": "nicoya_HUA2W_pre",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "HUA2W",
+"record": "pre",
+"lat": 10.0177,
+"lon": -85.3517,
+"r2": 0.41,
+"n_trans": 3,
+"years": "2002.7-2012.6",
+"fit": "img/fit/nicoya_HUA2W_pre.png",
+"phase": "img/phase/nicoya_HUA2W_pre.png",
+"rolling": [
+"img/rolling/nicoya_HUA2W_pre_T2007.25.png",
+"img/rolling/nicoya_HUA2W_pre_T2008.55.png"
+]
+},
+{
+"id": "nicoya_IND1W_post",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "IND1W",
+"record": "post",
+"lat": 9.8646,
+"lon": -85.5022,
+"r2": -0.33,
+"n_trans": 11,
+"years": "2012.9-2026.7",
+"fit": "img/fit/nicoya_IND1W_post.png",
+"phase": "img/phase/nicoya_IND1W_post.png",
+"rolling": [
+"img/rolling/nicoya_IND1W_post_T2025.28.png",
+"img/rolling/nicoya_IND1W_post_T2025.41.png"
+]
+},
+{
+"id": "nicoya_IND1W_pre",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "IND1W",
+"record": "pre",
+"lat": 9.8646,
+"lon": -85.5022,
+"r2": -0.03,
+"n_trans": 6,
+"years": "2002.6-2012.4",
+"fit": "img/fit/nicoya_IND1W_pre.png",
+"phase": "img/phase/nicoya_IND1W_pre.png",
+"rolling": [
+"img/rolling/nicoya_IND1W_pre_T2008.57.png",
+"img/rolling/nicoya_IND1W_pre_T2010.64.png"
+]
+},
+{
+"id": "nicoya_QSECW_post",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "QSECW",
+"record": "post",
+"lat": 9.8404,
+"lon": -85.3573,
+"r2": 0.03,
+"n_trans": 6,
+"years": "2013.2-2026.9",
+"fit": "img/fit/nicoya_QSECW_post.png",
+"phase": "img/phase/nicoya_QSECW_post.png",
+"rolling": [
+"img/rolling/nicoya_QSECW_post_T2025.18.png",
+"img/rolling/nicoya_QSECW_post_T2026.75.png"
+]
+},
+{
+"id": "nicoya_QSECW_pre",
+"region": "nicoya",
+"region_name": "Nicoya, Costa Rica",
+"depth_class": "other",
+"depth": "~10-30 km",
+"station": "QSECW",
+"record": "pre",
+"lat": 9.8404,
+"lon": -85.3573,
+"r2": 0.42,
+"n_trans": 4,
+"years": "2006.3-2012.7",
+"fit": "img/fit/nicoya_QSECW_pre.png",
+"phase": "img/phase/nicoya_QSECW_pre.png",
+"rolling": [
+"img/rolling/nicoya_QSECW_pre_T2012.48.png"
+]
+},
+{
+"id": "yaeyama_J500",
+"region": "yaeyama",
+"region_name": "Yaeyama, Japan",
+"depth_class": "other",
+"depth": "not used (overfit)",
+"station": "J500",
+"record": "",
+"lat": 24.4263,
+"lon": 123.792,
+"r2": 0.79,
+"n_trans": 45,
+"years": "1996.2-2026.8",
+"fit": "img/fit/yaeyama_J500.png",
+"phase": "img/phase/yaeyama_J500.png",
+"rolling": [
+"img/rolling/yaeyama_J500_T2025.79.png",
+"img/rolling/yaeyama_J500_T2026.31.png"
+]
+},
+{
+"id": "yaeyama_J750",
+"region": "yaeyama",
+"region_name": "Yaeyama, Japan",
+"depth_class": "other",
+"depth": "not used (overfit)",
+"station": "J750",
+"record": "",
+"lat": 24.3389,
+"lon": 124.1726,
+"r2": 0.53,
+"n_trans": 52,
+"years": "1997.2-2026.8",
+"fit": "img/fit/yaeyama_J750.png",
+"phase": "img/phase/yaeyama_J750.png",
+"rolling": [
+"img/rolling/yaeyama_J750_T2025.77.png",
+"img/rolling/yaeyama_J750_T2026.37.png"
+]
+},
+{
+"id": "yaeyama_J751N",
+"region": "yaeyama",
+"region_name": "Yaeyama, Japan",
+"depth_class": "other",
+"depth": "not used (overfit)",
+"station": "J751N",
+"record": "",
+"lat": 24.0615,
+"lon": 123.7958,
+"r2": 0.66,
+"n_trans": 53,
+"years": "1997.2-2026.8",
+"fit": "img/fit/yaeyama_J751N.png",
+"phase": "img/phase/yaeyama_J751N.png",
+"rolling": [
+"img/rolling/yaeyama_J751N_T2025.97.png",
+"img/rolling/yaeyama_J751N_T2026.52.png"
+]
+},
+{
+"id": "yaeyama_J751S",
+"region": "yaeyama",
+"region_name": "Yaeyama, Japan",
+"depth_class": "other",
+"depth": "not used (overfit)",
+"station": "J751S",
+"record": "",
+"lat": 24.0615,
+"lon": 123.7958,
+"r2": 0.65,
+"n_trans": 52,
+"years": "1997.2-2026.8",
+"fit": "img/fit/yaeyama_J751S.png",
+"phase": "img/phase/yaeyama_J751S.png",
+"rolling": [
+"img/rolling/yaeyama_J751S_T2025.80.png",
+"img/rolling/yaeyama_J751S_T2026.24.png"
+]
+},
+{
+"id": "shumagin_AB07S",
+"region": "shumagin",
+"region_name": "Shumagin, Alaska",
+"depth_class": "other",
+"depth": "no clear SSE depth",
+"station": "AB07S",
+"record": "",
+"lat": 55.3493,
+"lon": -160.4768,
+"r2": -0.35,
+"n_trans": 13,
+"years": "2004.8-2020.5",
+"fit": "img/fit/shumagin_AB07S.png",
+"phase": "img/phase/shumagin_AB07S.png",
+"rolling": [
+"img/rolling/shumagin_AB07S_T2016.47.png",
+"img/rolling/shumagin_AB07S_T2017.72.png"
+]
+},
+{
+"id": "shumagin_AC12S",
+"region": "shumagin",
+"region_name": "Shumagin, Alaska",
+"depth_class": "other",
+"depth": "no clear SSE depth",
+"station": "AC12S",
+"record": "",
+"lat": 54.831,
+"lon": -159.5896,
+"r2": 0.52,
+"n_trans": 10,
+"years": "2008.3-2020.5",
+"fit": "img/fit/shumagin_AC12S.png",
+"phase": "img/phase/shumagin_AC12S.png",
+"rolling": [
+"img/rolling/shumagin_AC12S_T2017.60.png",
+"img/rolling/shumagin_AC12S_T2018.13.png"
+]
+},
+{
+"id": "shumagin_AC28S",
+"region": "shumagin",
+"region_name": "Shumagin, Alaska",
+"depth_class": "other",
+"depth": "no clear SSE depth",
+"station": "AC28S",
+"record": "",
+"lat": 55.0785,
+"lon": -160.0492,
+"r2": -0.17,
+"n_trans": 19,
+"years": "2008.3-2020.5",
+"fit": "img/fit/shumagin_AC28S.png",
+"phase": "img/phase/shumagin_AC28S.png",
+"rolling": [
+"img/rolling/shumagin_AC28S_T2018.90.png",
+"img/rolling/shumagin_AC28S_T2020.37.png"
+]
+},
+{
+"id": "shumagin_AC41S",
+"region": "shumagin",
+"region_name": "Shumagin, Alaska",
+"depth_class": "other",
+"depth": "no clear SSE depth",
+"station": "AC41S",
+"record": "",
+"lat": 55.9087,
+"lon": -160.4073,
+"r2": -0.67,
+"n_trans": 25,
+"years": "2006.6-2020.5",
+"fit": "img/fit/shumagin_AC41S.png",
+"phase": "img/phase/shumagin_AC41S.png",
+"rolling": [
+"img/rolling/shumagin_AC41S_T2019.75.png",
+"img/rolling/shumagin_AC41S_T2020.17.png"
+]
+}
+]
