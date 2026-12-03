@@ -186,6 +186,10 @@ const SCENE = { xaxis:AX('PC1'), yaxis:AX('PC2'), zaxis:AX('PC3'), camera:{ eye:
 const LAYOUT = t => ({ title:{ text:t, font:{ size:13 } }, margin:{ l:0, r:0, t:30, b:0 }, scene:JSON.parse(JSON.stringify(SCENE)), showlegend:false, paper_bgcolor:'#fff' });
 const CFG = { displaylogo:false, responsive:true, modeBarButtonsToRemove:['toImage'] };
 
+function ydate(y) {   // decimal year -> calendar date
+  const yr = Math.floor(y), start = Date.UTC(yr, 0, 1), len = Date.UTC(yr + 1, 0, 1) - start;
+  return new Date(start + (y - yr) * len).toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
+}
 async function render() {
   const r = current.rec, v = document.getElementById('view');
   document.querySelectorAll('#records button').forEach(b => b.classList.toggle('on', b.dataset.id === r.id));
@@ -202,12 +206,12 @@ async function render() {
     return;
   }
   if (!r.rolling.length) { v.innerHTML = '<div class="cap">No rolling forecasts for this record.</div>'; return; }
-  v.innerHTML = r.rolling.map((id, n) => `<div class="ttl">Transition ${n + 1}</div><div id="rl${n}"></div>`).join('') + `<div class="cap">${CAP.rolling}</div>`;
+  v.innerHTML = r.rolling.map((id, n) => `<div class="ttl">Slow slip transition forecast ${n + 1} (${ydate(+id.split('_T').pop())})</div><div id="rl${n}"></div>`).join('') + `<div class="cap">${CAP.rolling}</div>`;
   r.rolling.forEach(async (id, n) => {
     const box = document.getElementById('rl' + n); let J = null;
     try { const q = await fetch(`data/rolling/${id}.json`); if (q.ok) J = await q.json(); } catch (e) {}
     if (!J) { box.innerHTML = `<img loading="lazy" src="img/rolling/${id}.png" alt="Rolling forecast">`; return; }   // older figure (no rotatable view yet)
-    box.previousElementSibling.textContent = `Transition ${n + 1} (at ${J.T.toFixed(2)})`;
+    box.previousElementSibling.textContent = `Slow slip transition forecast ${n + 1} (${ydate(J.T)})`;
     box.innerHTML = `<img loading="lazy" src="${J.img}" alt="Rolling forecast">
       <div class="row3" style="margin-top:8px"><div class="ps" id="rp${n}_0"></div><div class="ps" id="rp${n}_1"></div><div class="ps" id="rp${n}_2"></div></div>`;
     J.series.forEach((s, j) => {
