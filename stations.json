@@ -13,10 +13,10 @@
 "n_trans": 11,
 "years": "2006.4-2026.3",
 "fit": "img/fit/nz_CKID.png",
-"phase": "img/phase/nz_CKID.png",
+"phase": "data/phase/nz_CKID.json",
 "rolling": [
-"img/rolling/nz_CKID_T2022.99.png",
-"img/rolling/nz_CKID_T2025.19.png"
+"nz_CKID_T2022.99",
+"nz_CKID_T2025.19"
 ]
 },
 {
@@ -33,10 +33,10 @@
 "n_trans": 13,
 "years": "2007.8-2026.3",
 "fit": "img/fit/nz_CNST.png",
-"phase": "img/phase/nz_CNST.png",
+"phase": "data/phase/nz_CNST.json",
 "rolling": [
-"img/rolling/nz_CNST_T2023.72.png",
-"img/rolling/nz_CNST_T2024.83.png"
+"nz_CNST_T2023.72",
+"nz_CNST_T2024.83"
 ]
 },
 {
@@ -53,10 +53,10 @@
 "n_trans": 13,
 "years": "2002.5-2026.3",
 "fit": "img/fit/nz_GISB.png",
-"phase": "img/phase/nz_GISB.png",
+"phase": "data/phase/nz_GISB.json",
 "rolling": [
-"img/rolling/nz_GISB_T2024.79.png",
-"img/rolling/nz_GISB_T2025.89.png"
+"nz_GISB_T2024.79",
+"nz_GISB_T2025.89"
 ]
 },
 {
@@ -73,10 +73,10 @@
 "n_trans": 13,
 "years": "2004.8-2026.3",
 "fit": "img/fit/nz_KOKO.png",
-"phase": "img/phase/nz_KOKO.png",
+"phase": "data/phase/nz_KOKO.json",
 "rolling": [
-"img/rolling/nz_KOKO_T2024.88.png",
-"img/rolling/nz_KOKO_T2025.90.png"
+"nz_KOKO_T2024.88",
+"nz_KOKO_T2025.90"
 ]
 },
 {
@@ -93,10 +93,10 @@
 "n_trans": 11,
 "years": "2007.6-2026.3",
 "fit": "img/fit/nz_MAHI.png",
-"phase": "img/phase/nz_MAHI.png",
+"phase": "data/phase/nz_MAHI.json",
 "rolling": [
-"img/rolling/nz_MAHI_T2023.40.png",
-"img/rolling/nz_MAHI_T2024.83.png"
+"nz_MAHI_T2023.40",
+"nz_MAHI_T2024.83"
 ]
 },
 {
@@ -113,10 +113,10 @@
 "n_trans": 6,
 "years": "2005.2-2026.3",
 "fit": "img/fit/nz_PAWA.png",
-"phase": "img/phase/nz_PAWA.png",
+"phase": "data/phase/nz_PAWA.json",
 "rolling": [
-"img/rolling/nz_PAWA_T2021.35.png",
-"img/rolling/nz_PAWA_T2024.52.png"
+"nz_PAWA_T2021.35",
+"nz_PAWA_T2024.52"
 ]
 },
 {
@@ -133,10 +133,10 @@
 "n_trans": 5,
 "years": "2006.2-2026.3",
 "fit": "img/fit/nz_PORA.png",
-"phase": "img/phase/nz_PORA.png",
+"phase": "data/phase/nz_PORA.json",
 "rolling": [
-"img/rolling/nz_PORA_T2021.36.png",
-"img/rolling/nz_PORA_T2022.78.png"
+"nz_PORA_T2021.36",
+"nz_PORA_T2022.78"
 ]
 },
 {
@@ -153,10 +153,10 @@
 "n_trans": 10,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I037_post.png",
-"phase": "img/phase/boso_I037_post.png",
+"phase": "data/phase/boso_I037_post.json",
 "rolling": [
-"img/rolling/boso_I037_post_T2026.48.png",
-"img/rolling/boso_I037_post_T2026.72.png"
+"boso_I037_post_T2026.48",
+"boso_I037_post_T2026.72"
 ]
 },
 {
@@ -173,10 +173,10 @@
 "n_trans": 13,
 "years": "1994.3-2011.2",
 "fit": "img/fit/boso_I037_pre.png",
-"phase": "img/phase/boso_I037_pre.png",
+"phase": "data/phase/boso_I037_pre.json",
 "rolling": [
-"img/rolling/boso_I037_pre_T2008.09.png",
-"img/rolling/boso_I037_pre_T2010.09.png"
+"boso_I037_pre_T2008.09",
+"boso_I037_pre_T2010.09"
 ]
 },
 {
@@ -193,10 +193,10 @@
 "n_trans": 22,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I039_post.png",
-"phase": "img/phase/boso_I039_post.png",
+"phase": "data/phase/boso_I039_post.json",
 "rolling": [
-"img/rolling/boso_I039_post_T2026.22.png",
-"img/rolling/boso_I039_post_T2026.75.png"
+"boso_I039_post_T2026.22",
+"boso_I039_post_T2026.75"
 ]
 },
 {
@@ -213,10 +213,10 @@
 "n_trans": 11,
 "years": "1994.3-2011.2",
 "fit": "img/fit/boso_I039_pre.png",
-"phase": "img/phase/boso_I039_pre.png",
+"phase": "data/phase/boso_I039_pre.json",
 "rolling": [
-"img/rolling/boso_I039_pre_T2004.25.png",
-"img/rolling/boso_I039_pre_T2005.65.png"
+"boso_I039_pre_T2004.25",
+"boso_I039_pre_T2005.65"
 ]
 },
 {
@@ -233,10 +233,10 @@
 "n_trans": 7,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I041_post.png",
-"phase": "img/phase/boso_I041_post.png",
+"phase": "data/phase/boso_I041_post.json",
 "rolling": [
-"img/rolling/boso_I041_post_T2019.64.png",
-"img/rolling/boso_I041_post_T2024.12.png"
+"boso_I041_post_T2019.64",
+"boso_I041_post_T2024.12"
 ]
 },
 {
@@ -253,10 +253,10 @@
 "n_trans": 8,
 "years": "1994.3-2011.2",
 "fit": "img/fit/boso_I041_pre.png",
-"phase": "img/phase/boso_I041_pre.png",
+"phase": "data/phase/boso_I041_pre.json",
 "rolling": [
-"img/rolling/boso_I041_pre_T2002.67.png",
-"img/rolling/boso_I041_pre_T2007.47.png"
+"boso_I041_pre_T2002.67",
+"boso_I041_pre_T2007.47"
 ]
 },
 {
@@ -273,10 +273,10 @@
 "n_trans": 13,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I044_post.png",
-"phase": "img/phase/boso_I044_post.png",
+"phase": "data/phase/boso_I044_post.json",
 "rolling": [
-"img/rolling/boso_I044_post_T2023.84.png",
-"img/rolling/boso_I044_post_T2026.66.png"
+"boso_I044_post_T2023.84",
+"boso_I044_post_T2026.66"
 ]
 },
 {
@@ -293,10 +293,10 @@
 "n_trans": 9,
 "years": "1994.4-2011.2",
 "fit": "img/fit/boso_I044_pre.png",
-"phase": "img/phase/boso_I044_pre.png",
+"phase": "data/phase/boso_I044_pre.json",
 "rolling": [
-"img/rolling/boso_I044_pre_T2004.21.png",
-"img/rolling/boso_I044_pre_T2006.40.png"
+"boso_I044_pre_T2004.21",
+"boso_I044_pre_T2006.40"
 ]
 },
 {
@@ -313,10 +313,10 @@
 "n_trans": 7,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I045_post.png",
-"phase": "img/phase/boso_I045_post.png",
+"phase": "data/phase/boso_I045_post.json",
 "rolling": [
-"img/rolling/boso_I045_post_T2023.25.png",
-"img/rolling/boso_I045_post_T2024.13.png"
+"boso_I045_post_T2023.25",
+"boso_I045_post_T2024.13"
 ]
 },
 {
@@ -333,10 +333,10 @@
 "n_trans": 20,
 "years": "1994.3-2011.2",
 "fit": "img/fit/boso_I045_pre.png",
-"phase": "img/phase/boso_I045_pre.png",
+"phase": "data/phase/boso_I045_pre.json",
 "rolling": [
-"img/rolling/boso_I045_pre_T2007.03.png",
-"img/rolling/boso_I045_pre_T2009.13.png"
+"boso_I045_pre_T2007.03",
+"boso_I045_pre_T2009.13"
 ]
 },
 {
@@ -353,10 +353,10 @@
 "n_trans": 22,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_I047_post.png",
-"phase": "img/phase/boso_I047_post.png",
+"phase": "data/phase/boso_I047_post.json",
 "rolling": [
-"img/rolling/boso_I047_post_T2026.17.png",
-"img/rolling/boso_I047_post_T2026.66.png"
+"boso_I047_post_T2026.17",
+"boso_I047_post_T2026.66"
 ]
 },
 {
@@ -373,10 +373,10 @@
 "n_trans": 6,
 "years": "1994.3-2011.2",
 "fit": "img/fit/boso_I047_pre.png",
-"phase": "img/phase/boso_I047_pre.png",
+"phase": "data/phase/boso_I047_pre.json",
 "rolling": [
-"img/rolling/boso_I047_pre_T2000.62.png",
-"img/rolling/boso_I047_pre_T2004.74.png"
+"boso_I047_pre_T2000.62",
+"boso_I047_pre_T2004.74"
 ]
 },
 {
@@ -393,10 +393,10 @@
 "n_trans": 4,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_J226_post.png",
-"phase": "img/phase/boso_J226_post.png",
+"phase": "data/phase/boso_J226_post.json",
 "rolling": [
-"img/rolling/boso_J226_post_T2018.38.png",
-"img/rolling/boso_J226_post_T2024.11.png"
+"boso_J226_post_T2018.38",
+"boso_J226_post_T2024.11"
 ]
 },
 {
@@ -413,10 +413,10 @@
 "n_trans": 10,
 "years": "1996.3-2011.2",
 "fit": "img/fit/boso_J226_pre.png",
-"phase": "img/phase/boso_J226_pre.png",
+"phase": "data/phase/boso_J226_pre.json",
 "rolling": [
-"img/rolling/boso_J226_pre_T2007.85.png",
-"img/rolling/boso_J226_pre_T2009.94.png"
+"boso_J226_pre_T2007.85",
+"boso_J226_pre_T2009.94"
 ]
 },
 {
@@ -433,10 +433,10 @@
 "n_trans": 13,
 "years": "2011.4-2026.8",
 "fit": "img/fit/boso_J227_post.png",
-"phase": "img/phase/boso_J227_post.png",
+"phase": "data/phase/boso_J227_post.json",
 "rolling": [
-"img/rolling/boso_J227_post_T2026.49.png",
-"img/rolling/boso_J227_post_T2026.66.png"
+"boso_J227_post_T2026.49",
+"boso_J227_post_T2026.66"
 ]
 },
 {
@@ -453,10 +453,10 @@
 "n_trans": 3,
 "years": "1996.2-2011.2",
 "fit": "img/fit/boso_J227_pre.png",
-"phase": "img/phase/boso_J227_pre.png",
+"phase": "data/phase/boso_J227_pre.json",
 "rolling": [
-"img/rolling/boso_J227_pre_T2000.45.png",
-"img/rolling/boso_J227_pre_T2004.33.png"
+"boso_J227_pre_T2000.45",
+"boso_J227_pre_T2004.33"
 ]
 },
 {
@@ -473,10 +473,10 @@
 "n_trans": 5,
 "years": "2016.5-2026.5",
 "fit": "img/fit/ecuador_CSECW_post.png",
-"phase": "img/phase/ecuador_CSECW_post.png",
+"phase": "data/phase/ecuador_CSECW_post.json",
 "rolling": [
-"img/rolling/ecuador_CSECW_post_T2024.10.png",
-"img/rolling/ecuador_CSECW_post_T2025.57.png"
+"ecuador_CSECW_post_T2024.10",
+"ecuador_CSECW_post_T2025.57"
 ]
 },
 {
@@ -493,10 +493,10 @@
 "n_trans": 9,
 "years": "2009.0-2016.3",
 "fit": "img/fit/ecuador_CSECW_pre.png",
-"phase": "img/phase/ecuador_CSECW_pre.png",
+"phase": "data/phase/ecuador_CSECW_pre.json",
 "rolling": [
-"img/rolling/ecuador_CSECW_pre_T2015.50.png",
-"img/rolling/ecuador_CSECW_pre_T2015.94.png"
+"ecuador_CSECW_pre_T2015.50",
+"ecuador_CSECW_pre_T2015.94"
 ]
 },
 {
@@ -513,10 +513,10 @@
 "n_trans": 8,
 "years": "2016.5-2026.9",
 "fit": "img/fit/ecuador_ESMRW_post.png",
-"phase": "img/phase/ecuador_ESMRW_post.png",
+"phase": "data/phase/ecuador_ESMRW_post.json",
 "rolling": [
-"img/rolling/ecuador_ESMRW_post_T2025.29.png",
-"img/rolling/ecuador_ESMRW_post_T2025.38.png"
+"ecuador_ESMRW_post_T2025.29",
+"ecuador_ESMRW_post_T2025.38"
 ]
 },
 {
@@ -533,10 +533,10 @@
 "n_trans": 16,
 "years": "2008.0-2016.3",
 "fit": "img/fit/ecuador_ESMRW_pre.png",
-"phase": "img/phase/ecuador_ESMRW_pre.png",
+"phase": "data/phase/ecuador_ESMRW_pre.json",
 "rolling": [
-"img/rolling/ecuador_ESMRW_pre_T2015.60.png",
-"img/rolling/ecuador_ESMRW_pre_T2015.69.png"
+"ecuador_ESMRW_pre_T2015.60",
+"ecuador_ESMRW_pre_T2015.69"
 ]
 },
 {
@@ -553,10 +553,10 @@
 "n_trans": 38,
 "years": "1994.0-2026.7",
 "fit": "img/fit/cascadia_ALBH.png",
-"phase": "img/phase/cascadia_ALBH.png",
+"phase": "data/phase/cascadia_ALBH.json",
 "rolling": [
-"img/rolling/cascadia_ALBH_T2024.56.png",
-"img/rolling/cascadia_ALBH_T2025.70.png"
+"cascadia_ALBH_T2024.56",
+"cascadia_ALBH_T2025.70"
 ]
 },
 {
@@ -573,10 +573,10 @@
 "n_trans": 16,
 "years": "1995.4-2026.7",
 "fit": "img/fit/cascadia_NANO.png",
-"phase": "img/phase/cascadia_NANO.png",
+"phase": "data/phase/cascadia_NANO.json",
 "rolling": [
-"img/rolling/cascadia_NANO_T2022.17.png",
-"img/rolling/cascadia_NANO_T2022.96.png"
+"cascadia_NANO_T2022.17",
+"cascadia_NANO_T2022.96"
 ]
 },
 {
@@ -593,10 +593,10 @@
 "n_trans": 37,
 "years": "1996.0-2026.7",
 "fit": "img/fit/cascadia_NEAH.png",
-"phase": "img/phase/cascadia_NEAH.png",
+"phase": "data/phase/cascadia_NEAH.json",
 "rolling": [
-"img/rolling/cascadia_NEAH_T2024.59.png",
-"img/rolling/cascadia_NEAH_T2025.83.png"
+"cascadia_NEAH_T2024.59",
+"cascadia_NEAH_T2025.83"
 ]
 },
 {
@@ -613,10 +613,10 @@
 "n_trans": 22,
 "years": "2000.5-2026.7",
 "fit": "img/fit/cascadia_PGC5.png",
-"phase": "img/phase/cascadia_PGC5.png",
+"phase": "data/phase/cascadia_PGC5.json",
 "rolling": [
-"img/rolling/cascadia_PGC5_T2024.57.png",
-"img/rolling/cascadia_PGC5_T2025.69.png"
+"cascadia_PGC5_T2024.57",
+"cascadia_PGC5_T2025.69"
 ]
 },
 {
@@ -633,10 +633,10 @@
 "n_trans": 23,
 "years": "2001.9-2026.7",
 "fit": "img/fit/cascadia_SC02.png",
-"phase": "img/phase/cascadia_SC02.png",
+"phase": "data/phase/cascadia_SC02.json",
 "rolling": [
-"img/rolling/cascadia_SC02_T2024.56.png",
-"img/rolling/cascadia_SC02_T2025.71.png"
+"cascadia_SC02_T2024.56",
+"cascadia_SC02_T2025.71"
 ]
 },
 {
@@ -653,10 +653,10 @@
 "n_trans": 33,
 "years": "1996.0-2026.7",
 "fit": "img/fit/cascadia_SEAT.png",
-"phase": "img/phase/cascadia_SEAT.png",
+"phase": "data/phase/cascadia_SEAT.json",
 "rolling": [
-"img/rolling/cascadia_SEAT_T2024.54.png",
-"img/rolling/cascadia_SEAT_T2025.65.png"
+"cascadia_SEAT_T2024.54",
+"cascadia_SEAT_T2025.65"
 ]
 },
 {
@@ -673,10 +673,10 @@
 "n_trans": 33,
 "years": "1997.8-2026.7",
 "fit": "img/fit/cascadia_SEDR.png",
-"phase": "img/phase/cascadia_SEDR.png",
+"phase": "data/phase/cascadia_SEDR.json",
 "rolling": [
-"img/rolling/cascadia_SEDR_T2024.60.png",
-"img/rolling/cascadia_SEDR_T2025.65.png"
+"cascadia_SEDR_T2024.60",
+"cascadia_SEDR_T2025.65"
 ]
 },
 {
@@ -693,10 +693,10 @@
 "n_trans": 37,
 "years": "1994.3-2026.7",
 "fit": "img/fit/cascadia_UCLU.png",
-"phase": "img/phase/cascadia_UCLU.png",
+"phase": "data/phase/cascadia_UCLU.json",
 "rolling": [
-"img/rolling/cascadia_UCLU_T2025.15.png",
-"img/rolling/cascadia_UCLU_T2025.76.png"
+"cascadia_UCLU_T2025.15",
+"cascadia_UCLU_T2025.76"
 ]
 },
 {
@@ -713,10 +713,10 @@
 "n_trans": 4,
 "years": "1994.8-2026.7",
 "fit": "img/fit/bungo_J085.png",
-"phase": "img/phase/bungo_J085.png",
+"phase": "data/phase/bungo_J085.json",
 "rolling": [
-"img/rolling/bungo_J085_T2011.93.png",
-"img/rolling/bungo_J085_T2018.80.png"
+"bungo_J085_T2011.93",
+"bungo_J085_T2018.80"
 ]
 },
 {
@@ -733,10 +733,10 @@
 "n_trans": 5,
 "years": "1994.8-2026.7",
 "fit": "img/fit/bungo_J086.png",
-"phase": "img/phase/bungo_J086.png",
+"phase": "data/phase/bungo_J086.json",
 "rolling": [
-"img/rolling/bungo_J086_T2011.81.png",
-"img/rolling/bungo_J086_T2018.91.png"
+"bungo_J086_T2011.81",
+"bungo_J086_T2018.91"
 ]
 },
 {
@@ -753,10 +753,10 @@
 "n_trans": 2,
 "years": "1996.2-2026.7",
 "fit": "img/fit/bungo_J436.png",
-"phase": "img/phase/bungo_J436.png",
+"phase": "data/phase/bungo_J436.json",
 "rolling": [
-"img/rolling/bungo_J436_T2012.74.png",
-"img/rolling/bungo_J436_T2018.66.png"
+"bungo_J436_T2012.74",
+"bungo_J436_T2018.66"
 ]
 },
 {
@@ -773,10 +773,10 @@
 "n_trans": 4,
 "years": "1996.2-2026.7",
 "fit": "img/fit/bungo_J437.png",
-"phase": "img/phase/bungo_J437.png",
+"phase": "data/phase/bungo_J437.json",
 "rolling": [
-"img/rolling/bungo_J437_T2011.53.png",
-"img/rolling/bungo_J437_T2018.78.png"
+"bungo_J437_T2011.53",
+"bungo_J437_T2018.78"
 ]
 },
 {
@@ -793,10 +793,10 @@
 "n_trans": 8,
 "years": "1996.2-2026.7",
 "fit": "img/fit/bungo_J447.png",
-"phase": "img/phase/bungo_J447.png",
+"phase": "data/phase/bungo_J447.json",
 "rolling": [
-"img/rolling/bungo_J447_T2015.59.png",
-"img/rolling/bungo_J447_T2018.59.png"
+"bungo_J447_T2015.59",
+"bungo_J447_T2018.59"
 ]
 },
 {
@@ -813,10 +813,10 @@
 "n_trans": 4,
 "years": "1996.2-2026.7",
 "fit": "img/fit/bungo_J448.png",
-"phase": "img/phase/bungo_J448.png",
+"phase": "data/phase/bungo_J448.json",
 "rolling": [
-"img/rolling/bungo_J448_T2011.78.png",
-"img/rolling/bungo_J448_T2018.77.png"
+"bungo_J448_T2011.78",
+"bungo_J448_T2018.77"
 ]
 },
 {
@@ -833,10 +833,10 @@
 "n_trans": 3,
 "years": "1996.2-2026.7",
 "fit": "img/fit/bungo_J449.png",
-"phase": "img/phase/bungo_J449.png",
+"phase": "data/phase/bungo_J449.json",
 "rolling": [
-"img/rolling/bungo_J449_T2011.59.png",
-"img/rolling/bungo_J449_T2019.57.png"
+"bungo_J449_T2011.59",
+"bungo_J449_T2019.57"
 ]
 },
 {
@@ -853,10 +853,10 @@
 "n_trans": 3,
 "years": "1997.2-2026.7",
 "fit": "img/fit/bungo_J681.png",
-"phase": "img/phase/bungo_J681.png",
+"phase": "data/phase/bungo_J681.json",
 "rolling": [
-"img/rolling/bungo_J681_T2011.81.png",
-"img/rolling/bungo_J681_T2018.70.png"
+"bungo_J681_T2011.81",
+"bungo_J681_T2018.70"
 ]
 },
 {
@@ -873,10 +873,10 @@
 "n_trans": 7,
 "years": "2005.6-2026.9",
 "fit": "img/fit/cook_inlet_AC11S.png",
-"phase": "img/phase/cook_inlet_AC11S.png",
+"phase": "data/phase/cook_inlet_AC11S.json",
 "rolling": [
-"img/rolling/cook_inlet_AC11S_T2020.33.png",
-"img/rolling/cook_inlet_AC11S_T2022.28.png"
+"cook_inlet_AC11S_T2020.33",
+"cook_inlet_AC11S_T2022.28"
 ]
 },
 {
@@ -893,10 +893,10 @@
 "n_trans": 10,
 "years": "2005.5-2026.9",
 "fit": "img/fit/cook_inlet_AC20S.png",
-"phase": "img/phase/cook_inlet_AC20S.png",
+"phase": "data/phase/cook_inlet_AC20S.json",
 "rolling": [
-"img/rolling/cook_inlet_AC20S_T2021.08.png",
-"img/rolling/cook_inlet_AC20S_T2021.30.png"
+"cook_inlet_AC20S_T2021.08",
+"cook_inlet_AC20S_T2021.30"
 ]
 },
 {
@@ -913,9 +913,9 @@
 "n_trans": 3,
 "years": "2000.7-2026.9",
 "fit": "img/fit/cook_inlet_ATW2S.png",
-"phase": "img/phase/cook_inlet_ATW2S.png",
+"phase": "data/phase/cook_inlet_ATW2S.json",
 "rolling": [
-"img/rolling/cook_inlet_ATW2S_T2010.64.png"
+"cook_inlet_ATW2S_T2010.64"
 ]
 },
 {
@@ -932,10 +932,10 @@
 "n_trans": 4,
 "years": "2002.9-2026.9",
 "fit": "img/fit/cook_inlet_ZAN1S.png",
-"phase": "img/phase/cook_inlet_ZAN1S.png",
+"phase": "data/phase/cook_inlet_ZAN1S.json",
 "rolling": [
-"img/rolling/cook_inlet_ZAN1S_T2010.46.png",
-"img/rolling/cook_inlet_ZAN1S_T2023.86.png"
+"cook_inlet_ZAN1S_T2010.46",
+"cook_inlet_ZAN1S_T2023.86"
 ]
 },
 {
@@ -952,10 +952,10 @@
 "n_trans": 3,
 "years": "2004.0-2017.2",
 "fit": "img/fit/guerrero_ACYAS.png",
-"phase": "img/phase/guerrero_ACYAS.png",
+"phase": "data/phase/guerrero_ACYAS.json",
 "rolling": [
-"img/rolling/guerrero_ACYAS_T2009.74.png",
-"img/rolling/guerrero_ACYAS_T2013.97.png"
+"guerrero_ACYAS_T2009.74",
+"guerrero_ACYAS_T2013.97"
 ]
 },
 {
@@ -972,10 +972,10 @@
 "n_trans": 3,
 "years": "2014.9-2026.9",
 "fit": "img/fit/guerrero_TNATS.png",
-"phase": "img/phase/guerrero_TNATS.png",
+"phase": "data/phase/guerrero_TNATS.json",
 "rolling": [
-"img/rolling/guerrero_TNATS_T2021.86.png",
-"img/rolling/guerrero_TNATS_T2026.12.png"
+"guerrero_TNATS_T2021.86",
+"guerrero_TNATS_T2026.12"
 ]
 },
 {
@@ -992,10 +992,10 @@
 "n_trans": 3,
 "years": "2015.9-2026.9",
 "fit": "img/fit/guerrero_TNMQS.png",
-"phase": "img/phase/guerrero_TNMQS.png",
+"phase": "data/phase/guerrero_TNMQS.json",
 "rolling": [
-"img/rolling/guerrero_TNMQS_T2021.51.png",
-"img/rolling/guerrero_TNMQS_T2026.21.png"
+"guerrero_TNMQS_T2021.51",
+"guerrero_TNMQS_T2026.21"
 ]
 },
 {
@@ -1012,9 +1012,9 @@
 "n_trans": 2,
 "years": "2001.4-2015.9",
 "fit": "img/fit/guerrero_ZIHUS.png",
-"phase": "img/phase/guerrero_ZIHUS.png",
+"phase": "data/phase/guerrero_ZIHUS.json",
 "rolling": [
-"img/rolling/guerrero_ZIHUS_T2014.11.png"
+"guerrero_ZIHUS_T2014.11"
 ]
 },
 {
@@ -1031,10 +1031,10 @@
 "n_trans": 3,
 "years": "2003.2-2026.5",
 "fit": "img/fit/oaxaca_OAX2S.png",
-"phase": "img/phase/oaxaca_OAX2S.png",
+"phase": "data/phase/oaxaca_OAX2S.json",
 "rolling": [
-"img/rolling/oaxaca_OAX2S_T2018.39.png",
-"img/rolling/oaxaca_OAX2S_T2020.26.png"
+"oaxaca_OAX2S_T2018.39",
+"oaxaca_OAX2S_T2020.26"
 ]
 },
 {
@@ -1051,10 +1051,10 @@
 "n_trans": 7,
 "years": "2005.3-2022.7",
 "fit": "img/fit/oaxaca_OXPES.png",
-"phase": "img/phase/oaxaca_OXPES.png",
+"phase": "data/phase/oaxaca_OXPES.json",
 "rolling": [
-"img/rolling/oaxaca_OXPES_T2017.98.png",
-"img/rolling/oaxaca_OXPES_T2020.57.png"
+"oaxaca_OXPES_T2017.98",
+"oaxaca_OXPES_T2020.57"
 ]
 },
 {
@@ -1071,10 +1071,10 @@
 "n_trans": 7,
 "years": "2014.9-2026.9",
 "fit": "img/fit/oaxaca_TNNXS.png",
-"phase": "img/phase/oaxaca_TNNXS.png",
+"phase": "data/phase/oaxaca_TNNXS.json",
 "rolling": [
-"img/rolling/oaxaca_TNNXS_T2023.19.png",
-"img/rolling/oaxaca_TNNXS_T2026.05.png"
+"oaxaca_TNNXS_T2023.19",
+"oaxaca_TNNXS_T2026.05"
 ]
 },
 {
@@ -1091,10 +1091,10 @@
 "n_trans": 4,
 "years": "2012.9-2022.1",
 "fit": "img/fit/nicoya_BON2W_post.png",
-"phase": "img/phase/nicoya_BON2W_post.png",
+"phase": "data/phase/nicoya_BON2W_post.json",
 "rolling": [
-"img/rolling/nicoya_BON2W_post_T2017.86.png",
-"img/rolling/nicoya_BON2W_post_T2019.81.png"
+"nicoya_BON2W_post_T2017.86",
+"nicoya_BON2W_post_T2019.81"
 ]
 },
 {
@@ -1111,9 +1111,9 @@
 "n_trans": 2,
 "years": "2004.8-2011.6",
 "fit": "img/fit/nicoya_BON2W_pre.png",
-"phase": "img/phase/nicoya_BON2W_pre.png",
+"phase": "data/phase/nicoya_BON2W_pre.json",
 "rolling": [
-"img/rolling/nicoya_BON2W_pre_T2008.67.png"
+"nicoya_BON2W_pre_T2008.67"
 ]
 },
 {
@@ -1130,10 +1130,10 @@
 "n_trans": 12,
 "years": "2013.0-2026.9",
 "fit": "img/fit/nicoya_GRZAW_post.png",
-"phase": "img/phase/nicoya_GRZAW_post.png",
+"phase": "data/phase/nicoya_GRZAW_post.json",
 "rolling": [
-"img/rolling/nicoya_GRZAW_post_T2024.63.png",
-"img/rolling/nicoya_GRZAW_post_T2026.75.png"
+"nicoya_GRZAW_post_T2024.63",
+"nicoya_GRZAW_post_T2026.75"
 ]
 },
 {
@@ -1150,10 +1150,10 @@
 "n_trans": 5,
 "years": "2006.3-2012.7",
 "fit": "img/fit/nicoya_GRZAW_pre.png",
-"phase": "img/phase/nicoya_GRZAW_pre.png",
+"phase": "data/phase/nicoya_GRZAW_pre.json",
 "rolling": [
-"img/rolling/nicoya_GRZAW_pre_T2011.47.png",
-"img/rolling/nicoya_GRZAW_pre_T2012.16.png"
+"nicoya_GRZAW_pre_T2011.47",
+"nicoya_GRZAW_pre_T2012.16"
 ]
 },
 {
@@ -1170,10 +1170,10 @@
 "n_trans": 6,
 "years": "2012.9-2026.9",
 "fit": "img/fit/nicoya_HUA2W_post.png",
-"phase": "img/phase/nicoya_HUA2W_post.png",
+"phase": "data/phase/nicoya_HUA2W_post.json",
 "rolling": [
-"img/rolling/nicoya_HUA2W_post_T2022.36.png",
-"img/rolling/nicoya_HUA2W_post_T2025.17.png"
+"nicoya_HUA2W_post_T2022.36",
+"nicoya_HUA2W_post_T2025.17"
 ]
 },
 {
@@ -1190,10 +1190,10 @@
 "n_trans": 3,
 "years": "2002.7-2012.6",
 "fit": "img/fit/nicoya_HUA2W_pre.png",
-"phase": "img/phase/nicoya_HUA2W_pre.png",
+"phase": "data/phase/nicoya_HUA2W_pre.json",
 "rolling": [
-"img/rolling/nicoya_HUA2W_pre_T2007.25.png",
-"img/rolling/nicoya_HUA2W_pre_T2008.55.png"
+"nicoya_HUA2W_pre_T2007.25",
+"nicoya_HUA2W_pre_T2008.55"
 ]
 },
 {
@@ -1210,10 +1210,10 @@
 "n_trans": 11,
 "years": "2012.9-2026.7",
 "fit": "img/fit/nicoya_IND1W_post.png",
-"phase": "img/phase/nicoya_IND1W_post.png",
+"phase": "data/phase/nicoya_IND1W_post.json",
 "rolling": [
-"img/rolling/nicoya_IND1W_post_T2025.28.png",
-"img/rolling/nicoya_IND1W_post_T2025.41.png"
+"nicoya_IND1W_post_T2025.28",
+"nicoya_IND1W_post_T2025.41"
 ]
 },
 {
@@ -1230,10 +1230,10 @@
 "n_trans": 6,
 "years": "2002.6-2012.4",
 "fit": "img/fit/nicoya_IND1W_pre.png",
-"phase": "img/phase/nicoya_IND1W_pre.png",
+"phase": "data/phase/nicoya_IND1W_pre.json",
 "rolling": [
-"img/rolling/nicoya_IND1W_pre_T2008.57.png",
-"img/rolling/nicoya_IND1W_pre_T2010.64.png"
+"nicoya_IND1W_pre_T2008.57",
+"nicoya_IND1W_pre_T2010.64"
 ]
 },
 {
@@ -1250,10 +1250,10 @@
 "n_trans": 6,
 "years": "2013.2-2026.9",
 "fit": "img/fit/nicoya_QSECW_post.png",
-"phase": "img/phase/nicoya_QSECW_post.png",
+"phase": "data/phase/nicoya_QSECW_post.json",
 "rolling": [
-"img/rolling/nicoya_QSECW_post_T2025.18.png",
-"img/rolling/nicoya_QSECW_post_T2026.75.png"
+"nicoya_QSECW_post_T2025.18",
+"nicoya_QSECW_post_T2026.75"
 ]
 },
 {
@@ -1270,89 +1270,9 @@
 "n_trans": 4,
 "years": "2006.3-2012.7",
 "fit": "img/fit/nicoya_QSECW_pre.png",
-"phase": "img/phase/nicoya_QSECW_pre.png",
+"phase": "data/phase/nicoya_QSECW_pre.json",
 "rolling": [
-"img/rolling/nicoya_QSECW_pre_T2012.48.png"
-]
-},
-{
-"id": "yaeyama_J500",
-"region": "yaeyama",
-"region_name": "Yaeyama, Japan",
-"depth_class": "other",
-"depth": "not used (overfit)",
-"station": "J500",
-"record": "",
-"lat": 24.4263,
-"lon": 123.792,
-"r2": 0.79,
-"n_trans": 45,
-"years": "1996.2-2026.8",
-"fit": "img/fit/yaeyama_J500.png",
-"phase": "img/phase/yaeyama_J500.png",
-"rolling": [
-"img/rolling/yaeyama_J500_T2025.79.png",
-"img/rolling/yaeyama_J500_T2026.31.png"
-]
-},
-{
-"id": "yaeyama_J750",
-"region": "yaeyama",
-"region_name": "Yaeyama, Japan",
-"depth_class": "other",
-"depth": "not used (overfit)",
-"station": "J750",
-"record": "",
-"lat": 24.3389,
-"lon": 124.1726,
-"r2": 0.53,
-"n_trans": 52,
-"years": "1997.2-2026.8",
-"fit": "img/fit/yaeyama_J750.png",
-"phase": "img/phase/yaeyama_J750.png",
-"rolling": [
-"img/rolling/yaeyama_J750_T2025.77.png",
-"img/rolling/yaeyama_J750_T2026.37.png"
-]
-},
-{
-"id": "yaeyama_J751N",
-"region": "yaeyama",
-"region_name": "Yaeyama, Japan",
-"depth_class": "other",
-"depth": "not used (overfit)",
-"station": "J751N",
-"record": "",
-"lat": 24.0615,
-"lon": 123.7958,
-"r2": 0.66,
-"n_trans": 53,
-"years": "1997.2-2026.8",
-"fit": "img/fit/yaeyama_J751N.png",
-"phase": "img/phase/yaeyama_J751N.png",
-"rolling": [
-"img/rolling/yaeyama_J751N_T2025.97.png",
-"img/rolling/yaeyama_J751N_T2026.52.png"
-]
-},
-{
-"id": "yaeyama_J751S",
-"region": "yaeyama",
-"region_name": "Yaeyama, Japan",
-"depth_class": "other",
-"depth": "not used (overfit)",
-"station": "J751S",
-"record": "",
-"lat": 24.0615,
-"lon": 123.7958,
-"r2": 0.65,
-"n_trans": 52,
-"years": "1997.2-2026.8",
-"fit": "img/fit/yaeyama_J751S.png",
-"phase": "img/phase/yaeyama_J751S.png",
-"rolling": [
-"img/rolling/yaeyama_J751S_T2025.80.png",
-"img/rolling/yaeyama_J751S_T2026.24.png"
+"nicoya_QSECW_pre_T2012.48"
 ]
 },
 {
@@ -1369,10 +1289,10 @@
 "n_trans": 13,
 "years": "2004.8-2020.5",
 "fit": "img/fit/shumagin_AB07S.png",
-"phase": "img/phase/shumagin_AB07S.png",
+"phase": "data/phase/shumagin_AB07S.json",
 "rolling": [
-"img/rolling/shumagin_AB07S_T2016.47.png",
-"img/rolling/shumagin_AB07S_T2017.72.png"
+"shumagin_AB07S_T2016.47",
+"shumagin_AB07S_T2017.72"
 ]
 },
 {
@@ -1389,10 +1309,10 @@
 "n_trans": 10,
 "years": "2008.3-2020.5",
 "fit": "img/fit/shumagin_AC12S.png",
-"phase": "img/phase/shumagin_AC12S.png",
+"phase": "data/phase/shumagin_AC12S.json",
 "rolling": [
-"img/rolling/shumagin_AC12S_T2017.60.png",
-"img/rolling/shumagin_AC12S_T2018.13.png"
+"shumagin_AC12S_T2017.60",
+"shumagin_AC12S_T2018.13"
 ]
 },
 {
@@ -1409,10 +1329,10 @@
 "n_trans": 19,
 "years": "2008.3-2020.5",
 "fit": "img/fit/shumagin_AC28S.png",
-"phase": "img/phase/shumagin_AC28S.png",
+"phase": "data/phase/shumagin_AC28S.json",
 "rolling": [
-"img/rolling/shumagin_AC28S_T2018.90.png",
-"img/rolling/shumagin_AC28S_T2020.37.png"
+"shumagin_AC28S_T2018.90",
+"shumagin_AC28S_T2020.37"
 ]
 },
 {
@@ -1429,10 +1349,10 @@
 "n_trans": 25,
 "years": "2006.6-2020.5",
 "fit": "img/fit/shumagin_AC41S.png",
-"phase": "img/phase/shumagin_AC41S.png",
+"phase": "data/phase/shumagin_AC41S.json",
 "rolling": [
-"img/rolling/shumagin_AC41S_T2019.75.png",
-"img/rolling/shumagin_AC41S_T2020.17.png"
+"shumagin_AC41S_T2019.75",
+"shumagin_AC41S_T2020.17"
 ]
 }
 ]
